@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AGM Law Office</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f9ff;
+            color: #003366;
+        }
+
+        header {
+            background: linear-gradient(90deg, #003366, #0059b3);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .logo {
+            max-width: 350px;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            margin: 5px 0 0 0;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #ffcc00;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #003366;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 6px solid #ffcc00;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0059b3;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ffcc00;
+            color: #003366;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #ffd633;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="AGM Law Office Logo" class="logo">
+    <h1>AGM Law Office</h1>
+    <p>General Litigation & Corporate Law</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#lawyers">Our Lawyers</a>
+    <a href="#practice">Practice Areas</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <div class="card">
+        <p>
+            AGM Law Office provides strategic, reliable, and results-driven legal representation 
+            in General Litigation and Corporate Law. We are committed to excellence, integrity, 
+            and client-focused service.
+        </p>
+    </div>
+</section>
+
+<section id="lawyers">
+    <h2>Our Lawyers</h2>
+
+    <div class="card">
+        <h3>Atty. Renz Homer S. Arreola</h3>
+    </div>
+
+    <div class="card">
+        <h3>Atty. John Carlos Galamgam, CPA</h3>
+    </div>
+
+    <div class="card">
+        <h3>Atty. Tara Hannah Mante-Galamgam, CPA</h3>
+    </div>
+
+    <div class="card">
+        <h3>Atty. Cosme Heinrich Nemrod Tante</h3>
+    </div>
+</section>
+
+<section id="practice">
+    <h2>Area of Practice</h2>
+    <div class="card">
+        <ul>
+            <li>General Litigation</li>
+            <li>Corporate Law</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="card">
+        <p><strong>Office Address:</strong></p>
+        <p>
+            Unit 10 Barcelona Tower,<br>
+            Marquinton, Sto. Niño,<br>
+            Marikina City
+        </p>
+        <a href="#" class="btn">Schedule a Consultation</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AGM Law Office | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
